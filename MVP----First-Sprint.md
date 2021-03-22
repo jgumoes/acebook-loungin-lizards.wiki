@@ -1,6 +1,6 @@
 ## First Sprint: 22/03/20 - 23/03/20 (end of day)
 
-### First task: Set up Heroku
+## First task: Set up Heroku
 ```
  Time estimate: by the end of the day
  Todo: Set up live deployment on Heroku
