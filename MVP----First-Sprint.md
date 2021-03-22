@@ -7,7 +7,7 @@
  - Todo: Set up functioning deployment on Heroku
 ```
 
- **User Story**
+ - **User Story**
 ```
  As the client
  So that I can view progress
