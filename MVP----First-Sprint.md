@@ -7,11 +7,12 @@
  - Todo: Set up functioning deployment on Heroku
 ```
 
-
  **User Story**
+```
  As the client
  So that I can view progress
  I want the app deployed on Heroku
+```
 
 ### Second task
 ** Add Test Coverage, Code Quality, and Code Style checks [MEDIUM]**
