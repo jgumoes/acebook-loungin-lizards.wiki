@@ -1,10 +1,10 @@
 # Team Goals
 
 ## Rails
-        * Learn how to effectively set up a Rails Project - be confident with this by the end of the week <br>
-        * Basic understanding and confidence with Rails <br>
-        * Basic understanding and confidence with ActiveRecord <br>
-        * Clear understanding of how to write effective, test-first code with Rails <br>
+        - Learn how to effectively set up a Rails Project - be confident with this by the end of the week
+        - Basic understanding and confidence with Rails
+        - Basic understanding and confidence with ActiveRecord
+        - Clear understanding of how to write effective, test-first code with Rails
 
 **Clear communication**
       * Regular meetings and check-ins (morning stand-ups, afternoon retro, etc)
