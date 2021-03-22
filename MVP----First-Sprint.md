@@ -2,8 +2,8 @@
 
 ### First task
  **Set up Heroku**
- Time estimate: by the end of the day
- Todo: Set up functioning deployment on Heroku
+ - Time estimate: by the end of the day
+ - Todo: Set up functioning deployment on Heroku
 
  **User Story**
  As the client
