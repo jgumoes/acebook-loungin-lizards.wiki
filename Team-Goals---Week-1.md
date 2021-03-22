@@ -2,8 +2,8 @@
 
 ## Rails
         - Learn how to effectively set up a Rails Project - be confident with this by the end of the week
-        - Basic understanding and confidence with Rails
-        - Basic understanding and confidence with ActiveRecord
+        - Functional understanding and confidence with Rails
+        - Functional understanding and confidence with ActiveRecord
         - Clear understanding of how to write effective, test-first code with Rails
 
 **Clear communication**
