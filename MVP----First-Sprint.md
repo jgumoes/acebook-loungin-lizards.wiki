@@ -3,8 +3,8 @@
 ### First task
 ```
  **Set up Heroku**
- - Time estimate: by the end of the day
- - Todo: Set up functioning deployment on Heroku
+ Time estimate: by the end of the day
+ Todo: Set up live deployment on Heroku
 ```
 
  - **User Story**
@@ -15,14 +15,17 @@
 ```
 
 ### Second task
-** Add Test Coverage, Code Quality, and Code Style checks [MEDIUM]**
+```
+** Add Test Coverage, Code Quality, and Code Style checks**
  Time estimate: before lunch
  Todo: Add code-climate, rubocop and simplecov to project
-
- **User Story**
+```
+- **User Story**
+```
  As a developer
  So that I know that my code meets quality standards
  I want to add coverage, code quality, code style checks
+```
 
 ### Third task
  **Add CI/CD**
