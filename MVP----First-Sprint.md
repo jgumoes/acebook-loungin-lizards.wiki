@@ -1,6 +1,6 @@
-First Sprint: 22/03/20 - (end of day) 23/03/20
+# First Sprint: 22/03/20 - 23/03/20 (end of day)
 
-First task: 
+## First task
  **Set up Heroku**
  Time estimate: by the end of the day
  Todo: Set up functioning deployment on Heroku
@@ -10,7 +10,7 @@ First task:
  So that I can view progress
  I want the app deployed on Heroku
 
-Second task:
+## Second task
 ** Add Test Coverage, Code Quality, and Code Style checks [MEDIUM]**
  Time estimate: before lunch
  Todo: Add code-climate, rubocop and simplecov to project
@@ -20,7 +20,7 @@ Second task:
  So that I know that my code meets quality standards
  I want to add coverage, code quality, code style checks
 
-Third task:
+## Third task
  **Add CI/CD**
  Time estimate: till the end of Tuesday
  Todo: Build a deployment pipeline, to run your tests, linter and code coverage tests and only deploy the app if all of these are passing.
