@@ -17,7 +17,7 @@
  Time estimate: before lunch
  Todo: Add code-climate, rubocop and simplecov to project
 ```
-- **User Story**
+### User Story
 ```
  As a developer
  So that I know that my code meets quality standards
@@ -29,7 +29,7 @@
  Time estimate: till the end of Tuesday
  Todo: Build a deployment pipeline, to run your tests, linter and code coverage tests and only deploy the app if all of these are passing.
 ```
-- **User Story**
+### User Story
 ```
  As a developer
  So that my deployed app passes all tests
@@ -51,7 +51,7 @@
  - When they submit their details, they are logged in and redirected to their posts page with a message saying they were successful signing up
 
 ```
-- **User Story**
+### User Story
 ```
  As a user
  So I can use Lizardbook
