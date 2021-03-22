@@ -1,6 +1,6 @@
 # Team Goals
 
-**Rails**
+## Rails
         * Learn how to effectively set up a Rails Project - be confident with this by the end of the week <br>
         * Basic understanding and confidence with Rails <br>
         * Basic understanding and confidence with ActiveRecord <br>
