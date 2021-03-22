@@ -5,7 +5,7 @@
  Time estimate: by the end of the day
  Todo: Set up live deployment on Heroku
 ```
- - **User Story**
+### User Story
 ```
  As the client
  So that I can view progress
