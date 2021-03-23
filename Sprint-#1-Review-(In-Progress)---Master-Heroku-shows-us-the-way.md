@@ -20,10 +20,14 @@ CircleCI received exit code 128``
 ```
    * Admittedly, we could have been more methodical about solving this and thus come to the solution much quicker. We didn't even notice the documentation link in the error until near the end of the afternoon! That would have saved us a lot of time :). Still, we did approach it fairly methodically and we learned a lot, but we could've been more effective if we had more thoroughly read the error in the first place. A positive learning experience all around! How did we fix it?
 ```
-After posting the error message in our 'coaches' slack channel, we were lucky enough to get some guidance from a member of the cohort above us. 
-She showed us some of the work she had done and we slowly figured out that we had used an outdated version of circleci's config.yml (v 2.0), when we were much better served with v2.1 which uses Heroku orbs. 
-This is something else we would've noticed if we had parsed the documentation more thoroughly, and thus would have saved a lot of time. 
-Heroku orbs are sort of like libraries - they do all the heavy lifting for us. Once we implemented v2.1, it was smooth sailing!
+After posting the error message in our 'coaches' slack channel, 
+    we were lucky enough to get some guidance from a member of the cohort above us. 
+She showed us some of the work she had done and we slowly figured out that we had used an outdated version of circleci's config.yml (v 2.0), 
+    when we were much better served with v2.1 which uses Heroku orbs. 
+This is something else we would've noticed if we had parsed the documentation more thoroughly, 
+    and thus would have saved a lot of time. 
+Heroku orbs are sort of like libraries - they do all the heavy lifting for us. 
+    Once we implemented v2.1, it was smooth sailing!
 ```
 
    * We didn't begin any work on our sign-up user story, but we did break its down into its core features, and we have a rough idea of how we will approach it tomorrow. We will of course plan it first, and then focus on delivering value as efficiently as possible. We will most likely create a mock-up so that we know how we want it to look, and then split up into teams to tackle a few sub-features each. We're currently looking into [heartcombo/devise](https://github.com/heartcombo/devise) to help us with this user story, and it looks very promising.
