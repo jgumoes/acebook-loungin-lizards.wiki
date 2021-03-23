@@ -28,8 +28,8 @@ CircleCI received exit code 128``
 
    * We didn't begin any work on our sign-up user story, but we did break its down into its core features, and we have a rough idea of how we will approach it tomorrow. We will of course plan it first, and then focus on delivering value as efficiently as possible. We will most likely create a mock-up so that we know how we want it to look, and then split up into teams to tackle a few sub-features each. We're currently looking into [heartcombo/devise](https://github.com/heartcombo/devise) to help us with this user story, and it looks very promising.
 
-   Other refletions:
-      * We decided to experiment with taking an hour or so every other morning to do independent work and research, and thus have more to offer when we come together as a team.
+Other reflections:
+    * We decided to experiment with taking an hour or so every other morning to do independent work and research, and thus have more to offer when we come together as a team.
 
       * We also started setting timers so we're taking breaks regularly.
 
