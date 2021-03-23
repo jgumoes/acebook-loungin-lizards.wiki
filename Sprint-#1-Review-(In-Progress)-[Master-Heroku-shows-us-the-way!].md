@@ -40,7 +40,7 @@ Other reflections:
 
     We could've asked for help earlier but it was still valuable to learn what we learned.
 
-Action steps for tomorrow:
+Action steps to prepare for tomorrow:
 ```
 Meeting at 11.15 - may be altered if we're given a time slot with the client that clashes with it.
 Look into heartcombo/devise
