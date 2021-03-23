@@ -29,15 +29,16 @@ CircleCI received exit code 128``
    * We didn't begin any work on our sign-up user story, but we did break its down into its core features, and we have a rough idea of how we will approach it tomorrow. We will of course plan it first, and then focus on delivering value as efficiently as possible. We will most likely create a mock-up so that we know how we want it to look, and then split up into teams to tackle a few sub-features each. We're currently looking into [heartcombo/devise](https://github.com/heartcombo/devise) to help us with this user story, and it looks very promising.
 
 Other reflections:
-    * We decided to experiment with taking an hour or so every other morning to do independent work and research, and thus have more to offer when we come together as a team.
 
-      * We also started setting timers so we're taking breaks regularly.
+    We decided to experiment with taking an hour or so every other morning to do independent work and research, and thus have more to offer when we come together as a team.
 
-      * All of the work today was mobbed, as we all wanted to understand the tools we were using + we thought it was best to finish the set up before we moved on to product features. We will begin pairing from tomorrow.
+    We also started setting timers so we're taking breaks regularly.
 
-      * We did a good job of regularly communicating important boundaries, and checking in with each other to make sure everyone felt included and well.
+    All of the work today was mobbed, as we all wanted to understand the tools we were using + we thought it was best to finish the set up before we moved on to product features. We will begin pairing from tomorrow.
 
-      * We could've asked for help earlier but it was still valuable to learn what we learned.
+    We did a good job of regularly communicating important boundaries, and checking in with each other to make sure everyone felt included and well.
+
+    We could've asked for help earlier but it was still valuable to learn what we learned.
 
 Action steps for tomorrow:
 ```
