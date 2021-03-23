@@ -1,4 +1,4 @@
-# First Sprint: 23/03/20 - 24/03/20
+# Sprint #1: 23/03/20 - 24/03/20
 
 ## First task: Set up Heroku
 ```
