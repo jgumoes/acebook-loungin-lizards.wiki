@@ -18,18 +18,17 @@ fatal: Authentication failed for 'https://heroku:@git.heroku.com/.git/'``
 Exited with code exit status 128``
 CircleCI received exit code 128``
 ```
-Admittedly, we could have been more methodical about solving this and thus come to the solution much quicker. We didn't even notice the documentation link in the error until near the end of the afternoon! That would have saved us a lot of time :). Still, we did approach it fairly methodically and we learned a lot, but we could've been more effective if we had more thoroughly read the error in the first place. A positive learning experience all around!
+   * Admittedly, we could have been more methodical about solving this and thus come to the solution much quicker. We didn't even notice the documentation link in the error until near the end of the afternoon! That would have saved us a lot of time :). Still, we did approach it fairly methodically and we learned a lot, but we could've been more effective if we had more thoroughly read the error in the first place. A positive learning experience all around! How did we fix it?
 
-* How did we fix it?
-
-* After posting the error message in our 'coaches' slack channel, we were lucky enough to get some guidance from a member of the cohort above us. She showed us some of the work she had done and we slowly figured out that we had used an outdated version of circleci's config.yml (v 2.0), when we were much better served with v2.1 which uses Heroku orbs. This is something else we would've noticed if we had parsed the documentation more thoroughly, and thus would have saved a lot of time. Heroku orbs are sort of like libraries - they do all the heavy lifting for us. Once we implemented v2.1, it was smooth sailing!
+After posting the error message in our 'coaches' slack channel, we were lucky enough to get some guidance from a member of the cohort above us. She showed us some of the work she had done and we slowly figured out that we had used an outdated version of circleci's config.yml (v 2.0), when we were much better served with v2.1 which uses Heroku orbs. This is something else we would've noticed if we had parsed the documentation more thoroughly, and thus would have saved a lot of time. Heroku orbs are sort of like libraries - they do all the heavy lifting for us. Once we implemented v2.1, it was smooth sailing!
 
    * We didn't begin any work on our sign-up user story, but we did break its down into its core features, and we have a rough idea of how we will approach it tomorrow. We will of course plan it first, and then focus on delivering value as efficiently as possible. We will most likely create a mock-up so that we know how we want it to look, and then split up into teams to tackle a few sub-features each. We're currently looking into [heartcombo/devise](https://github.com/heartcombo/devise) to help us with this user story, and it looks very promising.
 
-   * Some other things:
+   Other notes:
       * We decided to experiment with taking an hour or so every other morning to do independent work and research, and thus have more to offer when we come together as a team.
       * We also started setting timers so we're taking breaks regularly.
       * All of the work today was mobbed, as we all wanted to understand the tools we were using + we thought it was best to finish the set up before we moved on to product features. We will begin pairing from tomorrow.
+      * We did a good job of regularly communicating important boundaries, and checking in with each other to make sure everyone felt included and well.
 
 Action steps for tomorrow:
 ```
