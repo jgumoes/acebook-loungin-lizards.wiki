@@ -1,4 +1,4 @@
-## On Day 1 of the Sprint (23/03/20), we:
+## On Day 1 of the Sprint (23/03/21), we:
 
 Completed three user stories today! They were all development-only user features (non-client), but this means that we can now focus purely on value-product features moving forward (unless the client requests further dev-only features). We:
 
