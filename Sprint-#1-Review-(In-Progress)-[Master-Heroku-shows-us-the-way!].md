@@ -51,4 +51,4 @@ Continue to understand & learn about Rails
 
 Today we have our first client meeting @ 11.30. We will report back this afternoon following any changes to the clients specifications and group retro. 
 
-Daily reflection: (afternoon retro)
+Daily reflection: (afternoon retro) (add template design from this morning)
