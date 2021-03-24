@@ -46,3 +46,9 @@ Meeting at 11.15 - may be altered if we're given a time slot with the client tha
 Look into heartcombo/devise
 Continue to understand & learn about Rails
 ```
+
+## Day 2 of the sprint (24/3/21)
+
+Today we have our first client meeting @ 11.30. We will report back this afternoon following any changes to the clients specifications and group retro. 
+
+Daily reflection: (afternoon retro)
