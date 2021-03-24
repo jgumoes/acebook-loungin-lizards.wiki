@@ -2,7 +2,7 @@
 
 ## First task: Set up Heroku
 ```
- Time estimate: by the end of Tuesday 23/03/20
+ Time estimate: by the end of Tuesday 23/03/21
  Todo: Set up live deployment on Heroku
 ```
 ### User Story
@@ -14,7 +14,7 @@
 
 ## Second task: Add Test Coverage, Code Quality, and Code Style checks
 ```
- Time estimate: By the end of Tuesday Morning 23/03/20
+ Time estimate: By the end of Tuesday Morning 23/03/21
  Todo: Add code-climate, rubocop and simplecov to project
 ```
 ### User Story
@@ -26,7 +26,7 @@
 
 ## Third task: Add CI/CD
 ```
- Time estimate: By the end of Tuesday 23/03/20
+ Time estimate: By the end of Tuesday 23/03/21
  Todo: Build a deployment pipeline, to run your tests, linter and code coverage tests and only deploy the app if all of these are passing.
 ```
 ### User Story
@@ -38,7 +38,7 @@
 
 ## Fourth task: User sign-up
 ```
- Time estimate: Till the end of Wednesday 24/03/20
+ Time estimate: Till the end of Wednesday 24/03/21
  Todo: 
  - if they visit another URL, they are redirected to the index
 
