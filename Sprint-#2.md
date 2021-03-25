@@ -1,4 +1,4 @@
-Today we started the second sprint!
+Today we started the second sprint! (25/03/21 - 26/03/21)
 # Day 1 (25/03/21)
 
 ## Daily Stand-Up
@@ -16,7 +16,6 @@ We decided to rotate teams in the afternoon.
 
 **What went well**
 ```
-
 Feel like we've made good progress with the user stories!
 Got actual tests written wooo
 Slowly but surely getting a more solid grasp on Rails fundamentals
