@@ -1,4 +1,5 @@
 Today we started the second sprint!
+# Day 1 (25/03/21)
 
 ## Daily Stand-Up
 ```
