@@ -54,7 +54,7 @@ Add some basic styling (look into Bulma, or another library)
 Client Review before lunch
 
 Afternoon:
-----------
+-----------
 Team meeting to decide on next direction
 Fix CD issues
 Week 1 Retro
