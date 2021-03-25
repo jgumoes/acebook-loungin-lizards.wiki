@@ -48,14 +48,14 @@ Jai: Get confident with testing in Rails, and more confident with it in general
 ```
  Morning
 ----------
-- 10 am: Daily Stand-Up
-- Finish up tests and features on current user stories (Max 50 minutes)
-- Add some basic styling (look into Bulma, or another library)
-- Client Review before lunch
+* 10 am: Daily Stand-Up
+* Finish up tests and features on current user stories (Max 50 minutes)
+* Add some basic styling (look into Bulma, or another library)
+* Client Review before lunch
 
  Afternoon
 -----------
-- 2pm: Team meeting to decide on next direction
-- Fix CD issues
-- Week 1 Retro
+* 2pm: Team meeting to decide on next direction
+* Fix CD issues
+* Week 1 Retro
 ```
