@@ -14,15 +14,15 @@ We decided to rotate teams in the afternoon.
 
 ## Retro
 
-What went well:
+**What went well**
+```
 
 Feel like we've made good progress with the user stories!
 Got actual tests written wooo
 Slowly but surely getting a more solid grasp on Rails fundamentals
-
 ```
-Implemented features
-
+**Implemented features**
+```
 users can only update their own posts
 users see a helpful message when trying to update other posts
 users can delete posts
@@ -32,13 +32,13 @@ users get a message if they try to delete other users’ posts
 un-skip controller specs and get them passing
 ```
 
-Things to improve
+**Things to improve**
 ```
 Adam: Understand Rails faster, wants to know more about how stuff works (everyone agrees)
 Jai: Get confident with testing in Rails, and more confident with it general
 ```
 
-Action steps for tomorrow
+**Action steps for tomorrow**
 ```
 Add some basic styling (look into Bulma, or another library)
 Finish up tests on current user stories
