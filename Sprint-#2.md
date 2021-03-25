@@ -2,7 +2,7 @@ Today we started the second sprint!
 # Day 1 (25/03/21)
 
 ## Daily Stand-Up
-```
+
 Discussed what's going well so far, and the benefits and drawbacks of using Rails.
 
 An advantage of using it is that it's quick to get an entire framework set up from scratch, but understanding how it does that can be overwhelming. Adding gems like Devise also adds to this confusion because they do so much under the hood, which is super helpful but very confusing when you have no idea what's happening. 
@@ -11,7 +11,7 @@ It seems that the reason for this is that Rails prioritises convention over conf
 
 We decided to carry on working on the user stories from yesterday afternoon.
 We decided to rotate teams in the afternoon.
-```
+
 ## Retro
 
 What went well:
