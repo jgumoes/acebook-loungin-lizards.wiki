@@ -21,15 +21,21 @@ Got actual tests written wooo
 Slowly but surely getting a more solid grasp on Rails fundamentals
 Jack used his sick Regex skills to fix Devise's broken email validation
 ```
-**Implemented features**
+**Features**
 ```
+**Implemented**
+
 users can only update their own posts
 users see a helpful message when trying to update other posts
 users can delete posts
-Still to do
+users are redirected to a sign up/sign in page if they're not logged in - they cannot access posts
+Github log in infrastructure built
+
+**Still to do**
 
 users get a message if they try to delete other users’ posts
 un-skip controller specs and get them passing
+Complete Github log in/fix errors
 ```
 
 **Things to improve**
@@ -42,6 +48,5 @@ Jai: Get confident with testing in Rails, and more confident with it in general
 ```
 Add some basic styling (look into Bulma, or another library)
 Finish up tests on current user stories
-GitHub authorisation still needs to be fixed and implemented - it currently crashes. (Low priority but cool to have)
 Fix CD issues
 ```
