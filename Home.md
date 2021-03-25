@@ -5,8 +5,8 @@ Here, you can find out about how acebook-loungin-lizards was developed and how t
 Try it out at https://aqueous-thicket-94433.herokuapp.com/ !
 
 Developed by:
-Adam Jonas	
-Charlie Davis-Miller	
-Jack Gumoes	
-Jai Jalah Kumar	
-Joanna Brigham	
+Adam Jonas <br>
+Charlie Davis-Miller <br>
+Jack Gumoes <br>
+Jai Jalah Kumar	<br>
+Joanna Brigham <br>
