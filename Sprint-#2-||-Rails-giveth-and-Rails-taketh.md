@@ -19,6 +19,7 @@ We decided to rotate teams in the afternoon.
 Feel like we've made good progress with the user stories!
 Got actual tests written wooo
 Slowly but surely getting a more solid grasp on Rails fundamentals
+Jack used his sick Regex skills to fix Devise's broken email validation
 ```
 **Implemented features**
 ```
@@ -41,4 +42,6 @@ Jai: Get confident with testing in Rails, and more confident with it in general
 ```
 Add some basic styling (look into Bulma, or another library)
 Finish up tests on current user stories
+GitHub authorisation still needs to be fixed and implemented - it currently crashes. (Low priority but cool to have)
+Fix CD issues
 ```
