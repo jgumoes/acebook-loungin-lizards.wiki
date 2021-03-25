@@ -25,17 +25,17 @@ Jack used his sick Regex skills to fix Devise's broken email validation
 ```
 **Implemented**
 
-users can only update their own posts
-users see a helpful message when trying to update other posts
-users can delete posts
-users are redirected to a sign up/sign in page if they're not logged in - they cannot access posts
-Github log in infrastructure built
+Users can only update their own posts
+Users see a helpful message when trying to update other people's posts
+Users can delete posts
+Users are redirected to a sign up/sign in page if they're not logged in - they cannot access posts
+Github log-in infrastructure built
 
 **Still to do**
 
-users get a message if they try to delete other users’ posts
-un-skip controller specs and get them passing
-Complete Github log in/fix errors
+Users get a message if they try to delete other users’ posts
+Un-skip controller specs and get them passing
+Complete Github log-in/fix errors
 ```
 
 **Things to improve**
