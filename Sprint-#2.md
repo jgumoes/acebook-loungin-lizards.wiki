@@ -34,7 +34,7 @@ un-skip controller specs and get them passing
 **Things to improve**
 ```
 Adam: Understand Rails faster, wants to know more about how stuff works (everyone agrees)
-Jai: Get confident with testing in Rails, and more confident with it general
+Jai: Get confident with testing in Rails, and more confident with it in general
 ```
 
 **Action steps for tomorrow**
