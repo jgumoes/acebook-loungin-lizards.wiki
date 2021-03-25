@@ -44,9 +44,16 @@ Adam: Understand Rails faster, wants to know more about how stuff works (everyon
 Jai: Get confident with testing in Rails, and more confident with it in general
 ```
 
-**Action steps for tomorrow**
+**Plan for tomorrow**
 ```
+Morning:
+Daily Stand-Up
+Finish up tests and features on current user stories (Max 50 minutes)
 Add some basic styling (look into Bulma, or another library)
-Finish up tests on current user stories
+Client Review before lunch
+
+Afternoon:
+Team meeting to decide on next direction
 Fix CD issues
+Week 1 Retro
 ```
