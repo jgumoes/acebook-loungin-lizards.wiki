@@ -24,9 +24,9 @@ Next week we could make sure to see how everyone is doing every day with somethi
         * Gain confidence with sprints
         * Every team member can explain and work with each part of the project
 For the most part.
-        * Regular Breaks
+`* Regular Breaks`
 This still needs some work but it's better than the beginning of the week.
-        * Pomodoro during pairing - if requested by pair partner
+        `* Pomodoro during pairing - if requested by pair partner`
 Using a Pomodoro app has been very helpful.
 
 ## Code Quality
