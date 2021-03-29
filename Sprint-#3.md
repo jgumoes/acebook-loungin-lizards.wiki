@@ -2,8 +2,8 @@
 
 **First steps**
 ```
-* Review outstanding pull request 
-* Get started on some easier features to get the momentum going
+- Review outstanding pull request 
+- Get started on some easier features to get the momentum going
 ```
 
 **Basic**
