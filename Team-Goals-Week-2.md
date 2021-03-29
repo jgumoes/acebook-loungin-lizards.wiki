@@ -23,6 +23,17 @@ We've now completed all the original user stories!
 
 We had a good meeting with Dana this morning, which strengthened the team and reinforced how important it is to check in with each other and listen to each other. This will definitely help us going forward with the project.
 
+We're looking forward to the demo day on Thursday and plan to use it as a practice session for final project. The plan is to film a demo video which we can use during the presentation.
+
+Ideas for the rest of the week-
+
+-write ReadMe
+-styling
+-demo video
+-complete the user stories we've started
+
+
+
 
 
 
