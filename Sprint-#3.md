@@ -1,4 +1,4 @@
-Day 1 - 29/03/21
+## Day 1 - 29/03/21
 
 **First steps**
 ```
@@ -17,6 +17,7 @@ Posts can have line breaks in them ~ 2 hours
 Users can only update their posts within 10 minutes of creation
 Posts show date they were posted, and who posted 
 Styling
+CircleCI tests
 ```
 **Further features**
 ```
