@@ -1,9 +1,11 @@
 Day 1 - 29/03/21
 
 **First steps:**
+```
  Review outstanding pull request
  Get started on some easier features to get the momentum going
- 
+```
+
 **Basic:**
  * Reverse order of posts ~ 30 min to an hour
  * Posts can have line breaks in them ~ 2 hours
