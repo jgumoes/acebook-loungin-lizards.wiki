@@ -1,6 +1,6 @@
 ## [The Penultimate Countdown](https://tinyurl.com/3hnyfrn6)
 
-What Went well
+**What Went well**
 ```
 - Regular communication and check-ins
 - Productive - good amount of functionality and styling
@@ -12,7 +12,7 @@ What Went well
 - Debugging 
 ```
 
-Things to improve
+**Things to improve**
 ```
 - Have a bit more structure to the meetings: Timewise and focus level - Have an agenda for each call so that we stayed focused
 - Make a pull request as soon as your feature is done - more efficient development workflow
@@ -20,7 +20,7 @@ Things to improve
 - Be even more methodical with our process - we've been good so far but we could still improve
 ```
 
-Next steps/ Final Sprint Plan:
+**Next steps/ Final Sprint Plan**
 ```
 - [Medium-High] Complete Profile Pic User Story
 - [Medium-High] Complete Comments User Story [Medium-High]
