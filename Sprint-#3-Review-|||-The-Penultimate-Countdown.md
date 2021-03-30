@@ -29,7 +29,7 @@
     Posts - Bordering or Tables
     Profile pic shows up next to name in Navbar (**Stretch** - Also appears nexts to posts and comments)
 
-- [Low Priority] Refactor - Separate concerns, helper methods on tests
+- [Low] Refactor - Separate concerns, helper methods on tests
 
 
 - [Nice to have - completely optional] User Page that shows their posts and profile pic 
