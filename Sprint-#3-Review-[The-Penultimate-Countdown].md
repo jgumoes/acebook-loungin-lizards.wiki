@@ -1,4 +1,4 @@
-## [The Penultimate Countdown](shorturl.at/cgpGS)
+## [The Penultimate Countdown](https://tinyurl.com/3hnyfrn6)
 
 What Went well
 ```
