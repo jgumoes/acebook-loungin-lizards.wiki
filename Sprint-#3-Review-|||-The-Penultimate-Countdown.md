@@ -22,12 +22,12 @@
 
 **Next steps/ Final Sprint Plan**
 ```
-- [Medium-High] Complete Profile Pic User Story
-- [Medium-High] Complete Comments User Story
-
 - [High] Make styling look professional
     Posts - Bordering or Tables
     Profile pic shows up next to name in Navbar (**Stretch** - Also appears nexts to posts and comments)
+
+- [Medium-High] Complete Profile Pic User Story
+- [Medium-High] Complete Comments User Story
 
 - [Low] Refactor - Separate concerns, helper methods on tests
 
