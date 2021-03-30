@@ -31,6 +31,5 @@
 
 - [Low] Refactor - Separate concerns, helper methods on tests
 
-
 - [Nice to have - completely optional] User Page that shows their posts and profile pic 
 ```
