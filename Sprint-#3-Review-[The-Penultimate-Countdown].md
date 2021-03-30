@@ -29,7 +29,7 @@
     Posts - Bordering or Tables
     Profile pic shows up next to name in Navbar (**Stretch** - Also appears nexts to posts and comments)
 
-    [Nice to have - completely optional] User Page that shows their posts and profile pic 
+- [Nice to have - completely optional] User Page that shows their posts and profile pic 
 
 - [Low Priority] Refactor - Separate concerns, helper methods on tests
 ```
