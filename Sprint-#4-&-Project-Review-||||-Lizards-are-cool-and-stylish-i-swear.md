@@ -2,7 +2,7 @@
 
 What went well
 ```
-- Good decision to limit addition features and focus further polishing current features & UX
+- Good decision to limit additional features + focus further polishing current features & UX
 - Styling & UX looks pretty good now!
 - Solid product - robust and well tested
 - Communication
