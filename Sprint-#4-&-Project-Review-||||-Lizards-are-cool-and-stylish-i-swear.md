@@ -18,6 +18,7 @@ What we could've done better
 - Some pending tests left over
 - Testing could've been better
 - The dropdown menu..
+- The like button's a bit unreliable - used jQuery for it and it has a couple of bugs
 ```
 
 Overall
